@@ -1,8 +1,8 @@
 {
   "schema": 3,
-  "generated_at": "2027-01-01T12:58:50+08:00",
+  "generated_at": "2027-01-02T12:31:24+08:00",
   "data_date": "2026-12-31",
-  "stale_days": 1,
+  "stale_days": 2,
   "calendars": {
     "CN": {
       "days": 8760,
